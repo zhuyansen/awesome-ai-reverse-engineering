@@ -44,9 +44,9 @@ The questions are answered by a decision model reading each README, not by hand.
 
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
-| [morluto/rea](https://github.com/morluto/rea) | 497.4k | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | [SAFE](https://agentskillshub.top/skill/morluto/rea/) |
+| [morluto/rea](https://github.com/morluto/rea) | 498.3k | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | [SAFE](https://agentskillshub.top/skill/morluto/rea/) |
 | [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | 13.7k | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | [SAFE](https://agentskillshub.top/skill/mrexodia/ida-pro-mcp/) |
-| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | 12.2k | MCP Server for Ghidra | [SAFE](https://agentskillshub.top/skill/LaurieWired/GhidraMCP/) |
+| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | 12.3k | MCP Server for Ghidra | [SAFE](https://agentskillshub.top/skill/LaurieWired/GhidraMCP/) |
 | [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 6.5k | Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch… | [SAFE](https://agentskillshub.top/skill/bethington/ghidra-mcp/) |
 | [duty1g/x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) | 3.0k | x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MC… | [SAFE](https://agentskillshub.top/skill/duty1g/x64dbg-mcp-server/) |
 | [angusdevgo/Seep-Reverse-Lab](https://github.com/angusdevgo/Seep-Reverse-Lab) | 2.7k | Agent-Native multi-platform reverse engineering and CWE-602 client-side authorization audit workbench. | [SAFE](https://agentskillshub.top/skill/angusdevgo/Seep-Reverse-Lab/) |
@@ -55,12 +55,12 @@ The questions are answered by a decision model reading each README, not by hand.
 | [LING71671/open-reverselab](https://github.com/LING71671/open-reverselab) | 1.4k | Open-source AI reverse-engineering workspace with a desktop app, red / blue / both analysis, parallel Goals, a security knowledge base, and MCP tools… | [SAFE](https://agentskillshub.top/skill/LING71671/open-reverselab/) |
 | [mrphrazer/reverser_ai](https://github.com/mrphrazer/reverser_ai) | 1.2k | Provides automated reverse engineering assistance through the use of local large language models (LLMs) on consumer hardware. | [SAFE](https://agentskillshub.top/skill/mrphrazer/reverser_ai/) |
 | [cyberkaida/reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant) | 1.0k | MCP server for reverse engineering tasks in Ghidra 👩‍💻 | [SAFE](https://agentskillshub.top/skill/cyberkaida/reverse-engineering-assistant/) |
-| [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) | 923 | Headless IDA Pro MCP Server | [SAFE](https://agentskillshub.top/skill/blacktop/ida-mcp-rs/) |
+| [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) | 924 | Headless IDA Pro MCP Server | [SAFE](https://agentskillshub.top/skill/blacktop/ida-mcp-rs/) |
 | [symgraph/IDAssist](https://github.com/symgraph/IDAssist) | 916 | AI-Powered Reverse Engineering Plugin for IDA Pro | [SAFE](https://agentskillshub.top/skill/symgraph/IDAssist/) |
-| [weirdmachine64/GhidraGPT](https://github.com/weirdmachine64/GhidraGPT) | 857 | Integrate LLM models directly into Ghidra for AI-enhanced reverse engineering. | [SAFE](https://agentskillshub.top/skill/weirdmachine64/GhidraGPT/) |
+| [weirdmachine64/GhidraGPT](https://github.com/weirdmachine64/GhidraGPT) | 858 | Integrate LLM models directly into Ghidra for AI-enhanced reverse engineering. | [SAFE](https://agentskillshub.top/skill/weirdmachine64/GhidraGPT/) |
 | [symgraph/GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP) | 824 | An native MCP server extension for Ghidra | [SAFE](https://agentskillshub.top/skill/symgraph/GhidrAssistMCP/) |
 | [AgentSmithers/x64DbgMCPServer](https://github.com/AgentSmithers/x64DbgMCPServer) | 759 | x64DbgMCPServer made from c# with Claude, Windsurf and Cursor support | [SAFE](https://agentskillshub.top/skill/AgentSmithers/x64DbgMCPServer/) |
-| [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | 717 | A reverse-engineering agent for IDA Pro and Binary Ninja | [SAFE](https://agentskillshub.top/skill/buzzer-re/Rikugan/) |
+| [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | 718 | A reverse-engineering agent for IDA Pro and Binary Ninja | [SAFE](https://agentskillshub.top/skill/buzzer-re/Rikugan/) |
 | [Wasdubya/x64dbgMCP](https://github.com/Wasdubya/x64dbgMCP) | 618 | Model Context Protocol for x64dbg & x32dbg | [SAFE](https://agentskillshub.top/skill/Wasdubya/x64dbgMCP/) |
 | [SetsunaYukiOvO/x64dbg-mcp](https://github.com/SetsunaYukiOvO/x64dbg-mcp) | 563 | MCP server plugin for x64dbg debugger - enables AI agents and external tools to control debugging via JSON-RPC 2.0 over HTTP/SSE | [SAFE](https://agentskillshub.top/skill/SetsunaYukiOvO/x64dbg-mcp/) |
 | [MxIris-Reverse-Engineering/ida-mcp-server](https://github.com/MxIris-Reverse-Engineering/ida-mcp-server) | 548 | A Model Context Protocol server for IDA | [SAFE](https://agentskillshub.top/skill/MxIris-Reverse-Engineering/ida-mcp-server/) |
@@ -75,14 +75,14 @@ The questions are answered by a decision model reading each README, not by hand.
 | [index-login/MobileRE-Skill](https://github.com/index-login/MobileRE-Skill) | 310 | AI Agent 驱动的移动端逆向技能集：Frida hook、一键脱壳、反检测绕过、内存 DEX dump、Ghidra MCP 符号/结构恢复。AI-agent skill system for mobile reverse engineering. | [SAFE](https://agentskillshub.top/skill/index-login/MobileRE-Skill/) |
 | [namename333/idapromcp_333](https://github.com/namename333/idapromcp_333) | 290 | 本项目基于 [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) 二次开发，轻量化了一些功能，在大项目逆向中占用更小，消耗更少token | [SAFE](https://agentskillshub.top/skill/namename333/idapromcp_333/) |
 | [saileaxh/iida-mcp](https://github.com/saileaxh/iida-mcp) | 285 | Faster, with excellent architecture, stronger performance, and kernel access support — an ida-mcp tool | [SAFE](https://agentskillshub.top/skill/saileaxh/iida-mcp/) |
-| [akiselev/ghidra-cli](https://github.com/akiselev/ghidra-cli) | 275 | Automate Ghidra reverse engineering from the command line — headless analysis, decompilation, and structured JSON output for AI agents like Claude Co… | [SAFE](https://agentskillshub.top/skill/akiselev/ghidra-cli/) |
+| [akiselev/ghidra-cli](https://github.com/akiselev/ghidra-cli) | 276 | Automate Ghidra reverse engineering from the command line — headless analysis, decompilation, and structured JSON output for AI agents like Claude Co… | [SAFE](https://agentskillshub.top/skill/akiselev/ghidra-cli/) |
 | [JameZUK/Arkana](https://github.com/JameZUK/Arkana) | 270 | Arkana - Your entire malware analysis lab, behind one AI prompt. 250+ MCP tools for binary analysis with Claude Code or other MCP | [SAFE](https://agentskillshub.top/skill/JameZUK/Arkana/) |
 | [mrphrazer/binary-ninja-headless-mcp](https://github.com/mrphrazer/binary-ninja-headless-mcp) | 265 | Headless Binary Ninja MCP server — giving AI agents deep reverse-engineering capabilities via 180 tools. | [SAFE](https://agentskillshub.top/skill/mrphrazer/binary-ninja-headless-mcp/) |
-| [Captain-AI-Hub/IDA-MCP](https://github.com/Captain-AI-Hub/IDA-MCP) | 255 | IDA MCP | [SAFE](https://agentskillshub.top/skill/Captain-AI-Hub/IDA-MCP/) |
+| [Captain-AI-Hub/IDA-MCP](https://github.com/Captain-AI-Hub/IDA-MCP) | 254 | IDA MCP | [SAFE](https://agentskillshub.top/skill/Captain-AI-Hub/IDA-MCP/) |
 | [bilieebiliee1-design/SOMCP](https://github.com/bilieebiliee1-design/SOMCP) | 229 | SOMCP 是一个运行在 Android 手机上的本地 SO 逆向 MCP 服务器。它通过 Streamable HTTP 暴露 MCP 工具，让客户端可以在手机上完成 ELF 结构分析、Rizin 反汇编/分析、LIEF ELF 修复/重写、补丁会话、构建导出、Cloudflare Tunnel… | [SAFE](https://agentskillshub.top/skill/bilieebiliee1-design/SOMCP/) |
 | [sjkim1127/Reversecore_MCP](https://github.com/sjkim1127/Reversecore_MCP) | 229 | A security-first MCP server that empowers AI agents to perform automated reverse engineering, malware analysis, forensics, vulnerability research, an… | [SAFE](https://agentskillshub.top/skill/sjkim1127/Reversecore_MCP/) |
 | [OwenPawl/cerberus-re-skill](https://github.com/OwenPawl/cerberus-re-skill) | 224 | cerberus-re is a local Apple-focused reverse-engineering workbench for building a repeatable three-headed static/dynamic/instrumentation loop around… | [SAFE](https://agentskillshub.top/skill/OwenPawl/cerberus-re-skill/) |
-| [banteg/bn](https://github.com/banteg/bn) | 224 | binary ninja cli for coding agents | [SAFE](https://agentskillshub.top/skill/banteg/bn/) |
+| [banteg/bn](https://github.com/banteg/bn) | 223 | binary ninja cli for coding agents | [SAFE](https://agentskillshub.top/skill/banteg/bn/) |
 | [dariushoule/x64dbg-skills](https://github.com/dariushoule/x64dbg-skills) | 221 | Claude Code plugin providing skills for x64dbg debugger automation | [SAFE](https://agentskillshub.top/skill/dariushoule/x64dbg-skills/) |
 | [biniamf/ai-reverse-engineering](https://github.com/biniamf/ai-reverse-engineering) | 216 | AI-Assisted Reverse Engineering with Ghidra | [SAFE](https://agentskillshub.top/skill/biniamf/ai-reverse-engineering/) |
 | [mrphrazer/ghidra-headless-mcp](https://github.com/mrphrazer/ghidra-headless-mcp) | 203 | Headless Ghidra MCP server — giving AI agents deep reverse-engineering capabilities. | [SAFE](https://agentskillshub.top/skill/mrphrazer/ghidra-headless-mcp/) |
@@ -109,7 +109,7 @@ The questions are answered by a decision model reading each README, not by hand.
 | [Invoke-RE/binja-lattice-mcp](https://github.com/Invoke-RE/binja-lattice-mcp) | 67 | Plugin interface for remote communications with Binary Ninja database and MCP server for interfacing with LLMs. | [SAFE](https://agentskillshub.top/skill/Invoke-RE/binja-lattice-mcp/) |
 | [Claude-Reverser/IDA-instances-MCP](https://github.com/Claude-Reverser/IDA-instances-MCP) | 63 | Custom build of ida-pro-mcp - stability-hardened MCP server for hosting headless IDA Pro instances | [SAFE](https://agentskillshub.top/skill/Claude-Reverser/IDA-instances-MCP/) |
 | [dariushoule/x64dbg-rippy](https://github.com/dariushoule/x64dbg-rippy) | 63 | AI reverse engineering assistant for x64dbg. Embeds a chat panel directly in the debugger with tool-use capabilities. | [SAFE](https://agentskillshub.top/skill/dariushoule/x64dbg-rippy/) |
-| [trailofbits/idac](https://github.com/trailofbits/idac) | 59 | idac - IDA Pro command line tool for agents and humans | [SAFE](https://agentskillshub.top/skill/trailofbits/idac/) |
+| [trailofbits/idac](https://github.com/trailofbits/idac) | 60 | idac - IDA Pro command line tool for agents and humans | [SAFE](https://agentskillshub.top/skill/trailofbits/idac/) |
 | [SuZiXunYue/ida-script-mcp](https://github.com/SuZiXunYue/ida-script-mcp) | 56 |  | [SAFE](https://agentskillshub.top/skill/SuZiXunYue/ida-script-mcp/) |
 | [MCPPhalanx/binaryninja-mcp](https://github.com/MCPPhalanx/binaryninja-mcp) | 54 | Another™ MCP Server for Binary Ninja with superpower 🥵 | [SAFE](https://agentskillshub.top/skill/MCPPhalanx/binaryninja-mcp/) |
 | [xxipv6/IDA-PRO-MCP-multiple](https://github.com/xxipv6/IDA-PRO-MCP-multiple) | 53 | 支持ida headless 多文件分析 | [CAUTION](https://agentskillshub.top/skill/xxipv6/IDA-PRO-MCP-multiple/) |
@@ -128,7 +128,7 @@ The questions are answered by a decision model reading each README, not by hand.
 |---|---:|---|---|
 | [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | 3.1k | Plugin for JADX to integrate MCP server | [SAFE](https://agentskillshub.top/skill/zinja-coder/jadx-ai-mcp/) |
 | [lkimuk/ReArk](https://github.com/lkimuk/ReArk) | 1.1k | An intelligent reverse engineering and AI-assisted analysis tool for HarmonyOS NEXT (HAP/APP/ABC), Android (APK/AAB), iOS (IPA), and native PE/ELF/Ma… | [SAFE](https://agentskillshub.top/skill/lkimuk/ReArk/) |
-| [zinja-coder/jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server) | 871 | MCP server for JADX-AI Plugin | [SAFE](https://agentskillshub.top/skill/zinja-coder/jadx-mcp-server/) |
+| [zinja-coder/jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server) | 872 | MCP server for JADX-AI Plugin | [SAFE](https://agentskillshub.top/skill/zinja-coder/jadx-mcp-server/) |
 | [zinja-coder/apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server) | 723 | A MCP Server for APK Tool (Part of Android Reverse Engineering MCP Suites) | [SAFE](https://agentskillshub.top/skill/zinja-coder/apktool-mcp-server/) |
 | [dnakov/frida-mcp](https://github.com/dnakov/frida-mcp) | 512 | MCP stdio server for frida | [SAFE](https://agentskillshub.top/skill/dnakov/frida-mcp/) |
 | [flankerhqd/jebmcp](https://github.com/flankerhqd/jebmcp) | 263 |  | [SAFE](https://agentskillshub.top/skill/flankerhqd/jebmcp/) |
@@ -152,7 +152,7 @@ The questions are answered by a decision model reading each README, not by hand.
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
 | [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) | 2.2k | A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server. | [SAFE](https://agentskillshub.top/skill/vmoranv/jshookmcp/) |
-| [WhiteNightShadow/wx-mp-mcp](https://github.com/WhiteNightShadow/wx-mp-mcp) | 337 | 微信小程序逆向 MCP — 在线实时解包 + AI 静态分析还原接口签名/加密，产出本地 Node.js 直接能跑的脚本（零侵入，不碰微信进程） | [SAFE](https://agentskillshub.top/skill/WhiteNightShadow/wx-mp-mcp/) |
+| [WhiteNightShadow/wx-mp-mcp](https://github.com/WhiteNightShadow/wx-mp-mcp) | 338 | 微信小程序逆向 MCP — 在线实时解包 + AI 静态分析还原接口签名/加密，产出本地 Node.js 直接能跑的脚本（零侵入，不碰微信进程） | [SAFE](https://agentskillshub.top/skill/WhiteNightShadow/wx-mp-mcp/) |
 | [wuji66dde/jshook-skill](https://github.com/wuji66dde/jshook-skill) | 276 | AI-powered JS reverse engineering: deobfuscation, crypto detection, CDP debugging, hook injection, anti-detection \| AI驱动JS逆向：反混淆、加密识别、CDP调试、Hook注入、反… | [SAFE](https://agentskillshub.top/skill/wuji66dde/jshook-skill/) |
 | [amd2g2zz/kunglao-agent](https://github.com/amd2g2zz/kunglao-agent) | 81 | The reverse-engineering expert agent: plans its own analysis path, derives every fact from raw evidence, and converges under mechanical verification… | [SAFE](https://agentskillshub.top/skill/amd2g2zz/kunglao-agent/) |
 
@@ -163,16 +163,16 @@ The questions are answered by a decision model reading each README, not by hand.
 
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
-| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46.1k | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + S… | [SAFE](https://agentskillshub.top/skill/zhaoxuya520/reverse-skill/) |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46.2k | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + S… | [SAFE](https://agentskillshub.top/skill/zhaoxuya520/reverse-skill/) |
 | [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) | 8.9k | Claude Code skill to support Android app's reverse engineering | [SAFE](https://agentskillshub.top/skill/SimoneAvogadro/android-reverse-engineering-skill/) |
 | [Dryxio/reagent](https://github.com/Dryxio/reagent) | 2.5k | Reconstruct and validate C/C++ code from compiled programs with AI. | [SAFE](https://agentskillshub.top/skill/Dryxio/reagent/) |
 | [P4nda0s/reverse-skills](https://github.com/P4nda0s/reverse-skills) | 2.4k | Reverse engineering skills for Claude Code \| 逆向工程 Claude Code Skills 插件 | [SAFE](https://agentskillshub.top/skill/P4nda0s/reverse-skills/) |
 | [2akouwu/reverify](https://github.com/2akouwu/reverify) | 1.4k | Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Grounded facts… | [SAFE](https://agentskillshub.top/skill/2akouwu/reverify/) |
 | [CreditTone/android-reverse-engineering-skill](https://github.com/CreditTone/android-reverse-engineering-skill) | 601 | 这是一套专为 Codex 适配的 Android 逆向分析 skill，支持在 Codex 会话中反编译 APK、XAPK、JAR、AAR，并结合 jadx、Fernflower/Vineflower 梳理 Manifest、包结构、网络层和调用链。它可辅助提取接口、URL、鉴权头、token 与… | [SAFE](https://agentskillshub.top/skill/CreditTone/android-reverse-engineering-skill/) |
-| [schlarpc/re-shell](https://github.com/schlarpc/re-shell) | 552 | Nix-powered agentic reverse engineering environment | [CAUTION](https://agentskillshub.top/skill/schlarpc/re-shell/) |
+| [schlarpc/re-shell](https://github.com/schlarpc/re-shell) | 553 | Nix-powered agentic reverse engineering environment | [CAUTION](https://agentskillshub.top/skill/schlarpc/re-shell/) |
 | [manyuegong33/r0crawl_skills](https://github.com/manyuegong33/r0crawl_skills) | 386 | r0crawl_skills is a massive reverse-engineering skill arsenal for web, Android, iOS, Frida, native binaries, protocols, malware, firmware, and anti-a… | [SAFE](https://agentskillshub.top/skill/manyuegong33/r0crawl_skills/) |
 | [miunasu/IDA-Skill](https://github.com/miunasu/IDA-Skill) | 242 | 使用skill让 AI Agent 像安全分析师一样分析恶意样本 \| AI Agent skill for automated malware analysis using IDA Pro | [SAFE](https://agentskillshub.top/skill/miunasu/IDA-Skill/) |
-| [vgrichina/re-skill](https://github.com/vgrichina/re-skill) | 193 | Claude Code skill for reverse engineering retro games — disassemble, annotate, extract assets, web port | [SAFE](https://agentskillshub.top/skill/vgrichina/re-skill/) |
+| [vgrichina/re-skill](https://github.com/vgrichina/re-skill) | 195 | Claude Code skill for reverse engineering retro games — disassemble, annotate, extract assets, web port | [SAFE](https://agentskillshub.top/skill/vgrichina/re-skill/) |
 | [incogbyte/android-reverse-engineering-claude-skill](https://github.com/incogbyte/android-reverse-engineering-claude-skill) | 142 | Claude Code skill that automates Android application reverse engineering | [SAFE](https://agentskillshub.top/skill/incogbyte/android-reverse-engineering-claude-skill/) |
 | [haikow/claude-reverse-skills](https://github.com/haikow/claude-reverse-skills) | 141 | Claude Code 逆向工程 skill 集合 (apk/ida/radare2/js) + IDA MCP 接入，跨平台 Linux/Mac/Windows | [SAFE](https://agentskillshub.top/skill/haikow/claude-reverse-skills/) |
 | [incogbyte/iOS-reverse-engineering-claude-skill](https://github.com/incogbyte/iOS-reverse-engineering-claude-skill) | 141 | Claude Code skill that enables Claude to extract, analyze, reverse engineer iOS apps | [SAFE](https://agentskillshub.top/skill/incogbyte/iOS-reverse-engineering-claude-skill/) |
@@ -188,7 +188,7 @@ The questions are answered by a decision model reading each README, not by hand.
 
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
-| [N0zoM1z0/dx-ball](https://github.com/N0zoM1z0/dx-ball) | 123 | Reconstructing DX-Ball 1.07 with REA, backed by original-x86 differential tests and pinned MSVC byte-exact oracles. | [SAFE](https://agentskillshub.top/skill/N0zoM1z0/dx-ball/) |
+| [N0zoM1z0/dx-ball](https://github.com/N0zoM1z0/dx-ball) | 124 | Reconstructing DX-Ball 1.07 with REA, backed by original-x86 differential tests and pinned MSVC byte-exact oracles. | [SAFE](https://agentskillshub.top/skill/N0zoM1z0/dx-ball/) |
 | [davehornik/WH3SaveEditor](https://github.com/davehornik/WH3SaveEditor) | 12 | Warhammer 3 Save Editor | [SAFE](https://agentskillshub.top/skill/davehornik/WH3SaveEditor/) |
 | [OceanJy333/meteor-mac](https://github.com/OceanJy333/meteor-mac) | 8 | 在 Apple Silicon Mac 上直接运行原版《流星蝴蝶剑》Meteor.exe：REA 逆向 + AI 写 Win32/DirectX→Mac 接口，不用 Wine；附老 Windows 程序移植 Mac 的 AI Skill | [SAFE](https://agentskillshub.top/skill/OceanJy333/meteor-mac/) |
 | [NullLabTests/OpenBSD_netcat_REA](https://github.com/NullLabTests/OpenBSD_netcat_REA) | 7 | Reverse-engineering the netcat-openbsd 1.234-1 binary with REA (Reverse Engineer Anything) + Ghidra | [SAFE](https://agentskillshub.top/skill/NullLabTests/OpenBSD_netcat_REA/) |
@@ -207,4 +207,4 @@ Open an issue with the GitHub URL. It goes through the same review as every entr
 
 ---
 
-Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-12.
+Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-13.
