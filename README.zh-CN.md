@@ -44,7 +44,7 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [morluto/rea](https://github.com/morluto/rea) | 503.6k | 用 agent 逆向分析任意对象，从应用行为到原生二进制。 | [SAFE](https://agentskillshub.top/skill/morluto/rea/) |
+| [morluto/rea](https://github.com/morluto/rea) | 504.4k | 用 agent 逆向分析任意对象，从应用行为到原生二进制。 | [SAFE](https://agentskillshub.top/skill/morluto/rea/) |
 | [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | 13.8k | 通过 MCP 连接 IDA Pro 与语言模型的 AI 逆向工程助手。 | [SAFE](https://agentskillshub.top/skill/mrexodia/ida-pro-mcp/) |
 | [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | 12.3k | MCP Server for Ghidra | [SAFE](https://agentskillshub.top/skill/LaurieWired/GhidraMCP/) |
 | [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | 6.5k | Ghidra MCP Server：面向 AI 逆向工程，支持 GUI 插件、无头服务器、延迟加载、批量操作、Ghidra Server 集成和 Docker… | [SAFE](https://agentskillshub.top/skill/bethington/ghidra-mcp/) |
@@ -58,7 +58,7 @@
 | [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) | 925 | 无界面 IDA Pro MCP Server | [SAFE](https://agentskillshub.top/skill/blacktop/ida-mcp-rs/) |
 | [symgraph/IDAssist](https://github.com/symgraph/IDAssist) | 920 | AI 驱动的 IDA Pro 逆向工程插件 | [SAFE](https://agentskillshub.top/skill/symgraph/IDAssist/) |
 | [weirdmachine64/GhidraGPT](https://github.com/weirdmachine64/GhidraGPT) | 859 | 将 LLM 模型直接集成到 Ghidra，用于 AI 增强的逆向工程。 | [SAFE](https://agentskillshub.top/skill/weirdmachine64/GhidraGPT/) |
-| [symgraph/GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP) | 827 | Ghidra 的原生 MCP 服务器扩展 | [SAFE](https://agentskillshub.top/skill/symgraph/GhidrAssistMCP/) |
+| [symgraph/GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP) | 829 | Ghidra 的原生 MCP 服务器扩展 | [SAFE](https://agentskillshub.top/skill/symgraph/GhidrAssistMCP/) |
 | [AgentSmithers/x64DbgMCPServer](https://github.com/AgentSmithers/x64DbgMCPServer) | 759 | 用 C# 编写的 x64DbgMCPServer，支持 Claude、Windsurf 和 Cursor | [SAFE](https://agentskillshub.top/skill/AgentSmithers/x64DbgMCPServer/) |
 | [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | 718 | 用于 IDA Pro 和 Binary Ninja 的逆向工程 agent | [SAFE](https://agentskillshub.top/skill/buzzer-re/Rikugan/) |
 | [Wasdubya/x64dbgMCP](https://github.com/Wasdubya/x64dbgMCP) | 618 | 用于 x64dbg 和 x32dbg 的 Model Context Protocol | [SAFE](https://agentskillshub.top/skill/Wasdubya/x64dbgMCP/) |
@@ -69,7 +69,7 @@
 | [clearbluejar/pyghidra-mcp](https://github.com/clearbluejar/pyghidra-mcp) | 476 | Python 命令行 Ghidra MCP | [SAFE](https://agentskillshub.top/skill/clearbluejar/pyghidra-mcp/) |
 | [llnl/OGhidra](https://github.com/llnl/OGhidra) | 475 | OGhidra 通过 Ollama 将大语言模型接入 Ghidra，支持自然语言二进制分析及对话查询和复杂逆向流程自动化。 | [SAFE](https://agentskillshub.top/skill/llnl/OGhidra/) |
 | [cellebrite-labs/ghidra-rpc](https://github.com/cellebrite-labs/ghidra-rpc) | 407 | Ghidra 的智能体逆向工程 skill | [SAFE](https://agentskillshub.top/skill/cellebrite-labs/ghidra-rpc/) |
-| [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) | 401 | radare2 的 MCP stdio 服务器 | [SAFE](https://agentskillshub.top/skill/radareorg/radare2-mcp/) |
+| [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) | 402 | radare2 的 MCP stdio 服务器 | [SAFE](https://agentskillshub.top/skill/radareorg/radare2-mcp/) |
 | [mrphrazer/agentic-malware-analysis](https://github.com/mrphrazer/agentic-malware-analysis) | 338 | 面向 Claude Code 和 Codex CLI 的智能体恶意软件分析环境，集成 MCP 反汇编器、逆向工具和结构化工作流。 | [SAFE](https://agentskillshub.top/skill/mrphrazer/agentic-malware-analysis/) |
 | [Recurse-Labs/recurse](https://github.com/Recurse-Labs/recurse) | 319 | 用于逆向工程的 AI 原生 IDE | [SAFE](https://agentskillshub.top/skill/Recurse-Labs/recurse/) |
 | [index-login/MobileRE-Skill](https://github.com/index-login/MobileRE-Skill) | 317 | AI agent 驱动的移动端逆向 skill：Frida hook、脱壳、反检测绕过、内存 DEX dump、Ghidra MCP 符号/结构恢复。 | [SAFE](https://agentskillshub.top/skill/index-login/MobileRE-Skill/) |
@@ -77,7 +77,7 @@
 | [saileaxh/iida-mcp](https://github.com/saileaxh/iida-mcp) | 284 | 采用新架构、性能更强并支持内核访问的 ida-mcp 工具 | [SAFE](https://agentskillshub.top/skill/saileaxh/iida-mcp/) |
 | [akiselev/ghidra-cli](https://github.com/akiselev/ghidra-cli) | 280 | 从命令行自动执行 Ghidra 逆向工程：无头分析、反编译并为 Claude Code 等 AI agent 输出结构化 JSON | [SAFE](https://agentskillshub.top/skill/akiselev/ghidra-cli/) |
 | [JameZUK/Arkana](https://github.com/JameZUK/Arkana) | 272 | Arkana：用一个 AI 提示词进行恶意软件分析，提供 250+ 个 MCP 工具，支持 Claude Code 或其他 MCP | [SAFE](https://agentskillshub.top/skill/JameZUK/Arkana/) |
-| [mrphrazer/binary-ninja-headless-mcp](https://github.com/mrphrazer/binary-ninja-headless-mcp) | 266 | 无界面 Binary Ninja MCP 服务器，通过 180 个工具为 AI agents 提供逆向工程能力。 | [SAFE](https://agentskillshub.top/skill/mrphrazer/binary-ninja-headless-mcp/) |
+| [mrphrazer/binary-ninja-headless-mcp](https://github.com/mrphrazer/binary-ninja-headless-mcp) | 267 | 无界面 Binary Ninja MCP 服务器，通过 180 个工具为 AI agents 提供逆向工程能力。 | [SAFE](https://agentskillshub.top/skill/mrphrazer/binary-ninja-headless-mcp/) |
 | [Captain-AI-Hub/IDA-MCP](https://github.com/Captain-AI-Hub/IDA-MCP) | 254 | IDA MCP | [SAFE](https://agentskillshub.top/skill/Captain-AI-Hub/IDA-MCP/) |
 | [bilieebiliee1-design/SOMCP](https://github.com/bilieebiliee1-design/SOMCP) | 231 | SOMCP：Android 本地 SO 逆向 MCP，支持 ELF 分析、Rizin 反汇编、LIEF 修复和 APK MCP 桥接。 | [SAFE](https://agentskillshub.top/skill/bilieebiliee1-design/SOMCP/) |
 | [sjkim1127/Reversecore_MCP](https://github.com/sjkim1127/Reversecore_MCP) | 230 | 面向安全的MCP服务器，支持AI agent自动化逆向工程、恶意软件分析、取证、漏洞研究和SAST，基于Radare2、YARA、LIEF、Capstone等。 | [SAFE](https://agentskillshub.top/skill/sjkim1127/Reversecore_MCP/) |
@@ -103,7 +103,7 @@
 | [icloudza/algokiller-plugin](https://github.com/icloudza/algokiller-plugin) | 81 | ARM64 跟踪证据分析与密码算法恢复——Claude Desktop 插件，配备 skills 和本地 MCP server，驱动原生 ak_search… | [SAFE](https://agentskillshub.top/skill/icloudza/algokiller-plugin/) |
 | [r0ysue/r0idamcp](https://github.com/r0ysue/r0idamcp) | 81 | r0idamcp 是采用 SSE 协议的 MCP server IDA Pro 插件，用于 LLM assistant 辅助的自动逆向工程 | [SAFE](https://agentskillshub.top/skill/r0ysue/r0idamcp/) |
 | [CSIT-SG/AETHER](https://github.com/CSIT-SG/AETHER) | 79 | AI 驱动的逆向工程助手，协助在 IDA Pro 中进行恶意软件分析。 | [SAFE](https://agentskillshub.top/skill/CSIT-SG/AETHER/) |
-| [PhoenixHairpin/mcp-termux](https://github.com/PhoenixHairpin/mcp-termux) | 71 | MCP RE v7.0：Android逆向工程MCP服务器，73个工具，stackplz eBPF、paradise内存、radare2静态分析，ARM64… | [SAFE](https://agentskillshub.top/skill/PhoenixHairpin/mcp-termux/) |
+| [PhoenixHairpin/mcp-termux](https://github.com/PhoenixHairpin/mcp-termux) | 72 | MCP RE v7.0：Android逆向工程MCP服务器，73个工具，stackplz eBPF、paradise内存、radare2静态分析，ARM64… | [SAFE](https://agentskillshub.top/skill/PhoenixHairpin/mcp-termux/) |
 | [HLND2T/CS2_VibeSignatures](https://github.com/HLND2T/CS2_VibeSignatures) | 69 | 通过 Agent SKILLS 和 ida-pro-mcp 生成 CS2 特征码 | [SAFE](https://agentskillshub.top/skill/HLND2T/CS2_VibeSignatures/) |
 | [pandaadir05/re-architect](https://github.com/pandaadir05/re-architect) | 68 | 逆向工程平台，结合静态分析与 AI 分析，支持 Ghidra、IDA Pro、Binary Ninja、函数自动分析和交互式 Web 可视化。 | [SAFE](https://agentskillshub.top/skill/pandaadir05/re-architect/) |
 | [Invoke-RE/binja-lattice-mcp](https://github.com/Invoke-RE/binja-lattice-mcp) | 67 | 用于与 Binary Ninja 数据库远程通信及通过 MCP server 与 LLMs 交互的插件接口。 | [SAFE](https://agentskillshub.top/skill/Invoke-RE/binja-lattice-mcp/) |
@@ -114,7 +114,7 @@
 | [xxipv6/IDA-PRO-MCP-multiple](https://github.com/xxipv6/IDA-PRO-MCP-multiple) | 53 | 支持 ida headless 多文件分析 | [CAUTION](https://agentskillshub.top/skill/xxipv6/IDA-PRO-MCP-multiple/) |
 | [symgraph/BinAssistMCP](https://github.com/symgraph/BinAssistMCP) | 50 | 提供 MCP 功能的 Binary Ninja 插件。 | [SAFE](https://agentskillshub.top/skill/symgraph/BinAssistMCP/) |
 | [symgraph/IDAssistMCP](https://github.com/symgraph/IDAssistMCP) | 50 | IDA Pro 的独立 MCP 服务器插件 | [SAFE](https://agentskillshub.top/skill/symgraph/IDAssistMCP/) |
-| [Claude-Reverser/IDA-instances-MCP](https://github.com/Claude-Reverser/IDA-instances-MCP) | 41 | ida-pro-mcp 定制版——用于托管无头 IDA Pro 实例的稳定性增强 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/Claude-Reverser/IDA-instances-MCP/) |
+| [Claude-Reverser/IDA-instances-MCP](https://github.com/Claude-Reverser/IDA-instances-MCP) | 40 | ida-pro-mcp 定制版——用于托管无头 IDA Pro 实例的稳定性增强 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/Claude-Reverser/IDA-instances-MCP/) |
 | [zboralski/ida-headless-mcp](https://github.com/zboralski/ida-headless-mcp) | 8 | 通过 Model Context Protocol 进行无界面 IDA Pro 二进制分析 | [SAFE](https://agentskillshub.top/skill/zboralski/ida-headless-mcp/) |
 | [fantay0312/ida-pro-mcp-plus](https://github.com/fantay0312/ida-pro-mcp-plus) | 7 | 增强版 IDA Pro MCP Server：多实例代理与面向 AI 分析的批量导出 | [SAFE](https://agentskillshub.top/skill/fantay0312/ida-pro-mcp-plus/) |
 | [cycloarcane/ghidra-mcp-setup](https://github.com/cycloarcane/ghidra-mcp-setup) | 6 | 通过 MCP 将 Ghidra 接入 Claude、gemini-cli 或 Ollama 的安装程序和教程 | [CAUTION](https://agentskillshub.top/skill/cycloarcane/ghidra-mcp-setup/) |
@@ -128,7 +128,7 @@
 |---|---:|---|---|
 | [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | 3.1k | Plugin for JADX to integrate MCP server | [SAFE](https://agentskillshub.top/skill/zinja-coder/jadx-ai-mcp/) |
 | [lkimuk/ReArk](https://github.com/lkimuk/ReArk) | 1.1k | 面向 HarmonyOS NEXT（HAP/APP/ABC）、Android（APK/AAB）、iOS（IPA）及原生 PE/ELF/Mach-O 二进制文件… | [SAFE](https://agentskillshub.top/skill/lkimuk/ReArk/) |
-| [zinja-coder/jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server) | 875 | JADX-AI Plugin 的 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/zinja-coder/jadx-mcp-server/) |
+| [zinja-coder/jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server) | 876 | JADX-AI Plugin 的 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/zinja-coder/jadx-mcp-server/) |
 | [zinja-coder/apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server) | 725 | APK Tool 的 MCP Server（Android 逆向工程 MCP 套件组成部分） | [SAFE](https://agentskillshub.top/skill/zinja-coder/apktool-mcp-server/) |
 | [dnakov/frida-mcp](https://github.com/dnakov/frida-mcp) | 513 | Frida 的 MCP stdio 服务器 | [SAFE](https://agentskillshub.top/skill/dnakov/frida-mcp/) |
 | [flankerhqd/jebmcp](https://github.com/flankerhqd/jebmcp) | 263 | JEB Pro 的简易 MCP server 和 Plugin，已在 Cline、Cursor、RooCode 上测试。需要 Python >= 3.11 和… | [SAFE](https://agentskillshub.top/skill/flankerhqd/jebmcp/) |
@@ -152,7 +152,7 @@
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) | 2.2k | 面向 AI agents 的搜索优先、结合用户配置的逆向工程工作区，一个 MCP server 集成 36 个领域的 735 个工具。 | [SAFE](https://agentskillshub.top/skill/vmoranv/jshookmcp/) |
-| [WhiteNightShadow/wx-mp-mcp](https://github.com/WhiteNightShadow/wx-mp-mcp) | 346 | 微信小程序逆向MCP：在线解包与AI静态分析，还原接口签名和加密，生成本地Node.js脚本，不修改微信进程 | [SAFE](https://agentskillshub.top/skill/WhiteNightShadow/wx-mp-mcp/) |
+| [WhiteNightShadow/wx-mp-mcp](https://github.com/WhiteNightShadow/wx-mp-mcp) | 348 | 微信小程序逆向MCP：在线解包与AI静态分析，还原接口签名和加密，生成本地Node.js脚本，不修改微信进程 | [SAFE](https://agentskillshub.top/skill/WhiteNightShadow/wx-mp-mcp/) |
 | [wuji66dde/jshook-skill](https://github.com/wuji66dde/jshook-skill) | 276 | JS逆向：反混淆、加密识别、CDP调试、Hook注入、反检测 | [SAFE](https://agentskillshub.top/skill/wuji66dde/jshook-skill/) |
 | [amd2g2zz/kunglao-agent](https://github.com/amd2g2zz/kunglao-agent) | 81 | 逆向工程 agent：自行规划分析路径，从原始证据推导每项事实，并通过机械化验证门槛收敛——固件、协议、Web/JS、风控、二进制。 | [SAFE](https://agentskillshub.top/skill/amd2g2zz/kunglao-agent/) |
 
@@ -173,10 +173,10 @@
 | [manyuegong33/r0crawl_skills](https://github.com/manyuegong33/r0crawl_skills) | 390 | r0crawl_skills 是用于 Web、Android、iOS、Frida、原生二进制、协议、恶意软件、固件和反分析的逆向工程 skill 集合，支持可… | [SAFE](https://agentskillshub.top/skill/manyuegong33/r0crawl_skills/) |
 | [miunasu/IDA-Skill](https://github.com/miunasu/IDA-Skill) | 243 | 用 skill 让 AI Agent 使用 IDA Pro 自动分析恶意样本 | [SAFE](https://agentskillshub.top/skill/miunasu/IDA-Skill/) |
 | [vgrichina/re-skill](https://github.com/vgrichina/re-skill) | 196 | Claude Code skill，用于逆向复古游戏：反汇编、注释、提取资源、移植到 Web | [SAFE](https://agentskillshub.top/skill/vgrichina/re-skill/) |
+| [incogbyte/android-reverse-engineering-claude-skill](https://github.com/incogbyte/android-reverse-engineering-claude-skill) | 145 | 用于自动化 Android 应用逆向工程的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/incogbyte/android-reverse-engineering-claude-skill/) |
 | [haikow/claude-reverse-skills](https://github.com/haikow/claude-reverse-skills) | 144 | Claude Code 逆向工程 skill 集合（apk/IDA/radare2/js），支持 IDA MCP，跨平台 Linux/Mac/Windows | [SAFE](https://agentskillshub.top/skill/haikow/claude-reverse-skills/) |
-| [incogbyte/android-reverse-engineering-claude-skill](https://github.com/incogbyte/android-reverse-engineering-claude-skill) | 144 | 用于自动化 Android 应用逆向工程的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/incogbyte/android-reverse-engineering-claude-skill/) |
 | [incogbyte/iOS-reverse-engineering-claude-skill](https://github.com/incogbyte/iOS-reverse-engineering-claude-skill) | 142 | Claude Code skill that enables Claude to extract, analyze, reverse engineer iOS apps | [SAFE](https://agentskillshub.top/skill/incogbyte/iOS-reverse-engineering-claude-skill/) |
-| [pardeike/DecompilerServer](https://github.com/pardeike/DecompilerServer) | 135 | A powerful MCP (Model Context Protocol) server for decompiling and analyzing .NET assemblies, with specialized support for Unity's Assembly-CSharp.dl… | [SAFE](https://agentskillshub.top/skill/pardeike/DecompilerServer/) |
+| [pardeike/DecompilerServer](https://github.com/pardeike/DecompilerServer) | 136 | A powerful MCP (Model Context Protocol) server for decompiling and analyzing .NET assemblies, with specialized support for Unity's Assembly-CSharp.dl… | [SAFE](https://agentskillshub.top/skill/pardeike/DecompilerServer/) |
 | [tihanyin/REx-skill](https://github.com/tihanyin/REx-skill) | 126 | REx@Skill - 面向二进制漏洞发现的智能体逆向工程执行 skill | [SAFE](https://agentskillshub.top/skill/tihanyin/REx-skill/) |
 | [blacktop/ipsw-skill](https://github.com/blacktop/ipsw-skill) | 109 | 适用于 ipsw 的 SKILL.md | [SAFE](https://agentskillshub.top/skill/blacktop/ipsw-skill/) |
 | [Karib0u/kernagent](https://github.com/Karib0u/kernagent) | 103 | 无头 AI agent，用于确定性逆向工程。 | [SAFE](https://agentskillshub.top/skill/Karib0u/kernagent/) |
@@ -207,4 +207,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-18。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-19。
